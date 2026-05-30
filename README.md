@@ -3,8 +3,7 @@
 ### Data Scientist | ML & Analytics Engineer | Applied MLOps Builder  
 📍 Halifax, UK · MSc Applied Data Science with Distinction · Mechatronics Engineering background
 
-I'm a **production-focused Data Scientist** who builds the bridge between  
-**machine learning, engineering systems, and real-world operations**.
+I'm a **production-focused Data Scientist** who builds the bridge between **machine learning, engineering systems, and real-world operations**.
 
 My work sits at the intersection of:
 
